@@ -1,0 +1,34 @@
+// 色定義
+$c-black: #000;
+$c-black-a11: rgb(0 0 0/ 0.11);
+$c-black-a20: rgb(0 0 0/ 0.2);
+$c-black-a60: rgb(0 0 0/ 0.6);
+
+$c-white: #fff;
+$c-white-a20: rgb(255 255 255/ 0.2);
+$c-white-a40: rgb(255 255 255/ 0.4);
+$c-white-a80: rgb(255 255 255/ 0.8);
+
+$c-base: #ffff;
+$c-base-a20: rgb(255 255 255/0.2);
+$c-base-a40: rgb(255 255 255/0.4);
+$c-base-a60: rgb(255 255 255/0.6);
+$c-base-a80: rgb(255 255 255/0.8);
+$c-base-light: #fafafa;
+
+$c-primary: #000;
+$c-secondary: #000;
+$c-tertiary: #000;
+
+$c-accent: #faa;
+
+$c-alert: #b80000;
+$c-alert-a10: rgb(184 0 0/0.1);
+
+$c-text: $c-black;
+$c-bg: $c-base;
+$c-border: #ddd;
+$c-disabled: #bbb;
+$c-bg-disabled: #e8e8e8;
+
+$c-grad-black-a60: linear-gradient(180deg, transparent 50%, $c-black-a60 100%);
